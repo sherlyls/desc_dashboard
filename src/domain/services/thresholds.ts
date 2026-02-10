@@ -1,0 +1,5 @@
+export const ERROR_RATE_DEGRADED = 5
+export const ERROR_RATE_WARNING = 2
+
+export const LATENCY_WARNING_MULTIPLIER = 1.5
+export const LATENCY_DEGRADED_MULTIPLIER = 2
